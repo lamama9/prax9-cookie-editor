@@ -1,6 +1,6 @@
 # Prax9 – Privacy Policy
 
-**Last updated: September 7, 2026**
+**Last updated: December 29, 2026**
 
 Prax9 – Cookie & Storage Editor ("Prax9", "the extension") is a browser extension designed to allow users to view and manage cookies, localStorage, and sessionStorage for websites they choose to inspect.
 
@@ -55,6 +55,8 @@ Prax9 uses Chrome's extension storage functionality to save user preferences and
 These settings may include language, theme, display mode, layout and interface preferences, and other extension configuration options.
 
 These settings are used only to provide and personalize the extension's functionality.
+
+To offer Undo, Prax9 keeps a copy of the items affected by your last change (delete, edit, add, or import) in the browser's memory on your device. This copy is not written to disk and is not transmitted. Undo is offered for up to 30 minutes, and the copy is gone when it is used or dismissed, or when the browser closes. For changes made in an Incognito tab, the copy is kept only while the extension's window is open.
 
 ## 6. Data Export and Import
 
