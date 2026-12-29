@@ -25,10 +25,10 @@ from a focused Chrome extension interface.
 For the Chrome Web Store **Privacy policy URL**, use:
 `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/privacy.html`
 
-## Before publishing
+## Links
 
-Replace `YOUR-EMAIL-HERE` in both `PRIVACY.md` and `privacy.html`
-with the support email you want to publish.
+Contact form:
+https://docs.google.com/forms/d/e/1FAIpQLSfVUMdTv2sbLqPvZRql9wXJ-_TE-MgkTRcScdmnDKo-d4ygbw/viewform
 
-Chrome Web Store link currently points to:
-https://chromewebstore.google.com/detail/oljfdcjnlfdhagahiopmdjbefoqkbcf
+Chrome Web Store:
+https://chromewebstore.google.com/detail/oljfdcjnlfdhagahiopmdjbebfogkbcf

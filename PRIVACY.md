@@ -104,6 +104,6 @@ Any updated version will be published at the same Privacy Policy URL with a revi
 
 ## 12. Contact
 
-For questions regarding this Privacy Policy or Prax9's privacy practices, contact:
+For questions regarding this Privacy Policy or Prax9's privacy practices, please use the contact form:
 
-**Email: YOUR-EMAIL-HERE**
+[Prax9 contact form](https://docs.google.com/forms/d/e/1FAIpQLSfVUMdTv2sbLqPvZRql9wXJ-_TE-MgkTRcScdmnDKo-d4ygbw/viewform)
